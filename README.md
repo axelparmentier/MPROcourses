@@ -12,11 +12,11 @@ Notes / slides for courses given at [Master Parisien de Recherche Opérationnell
 **Teaching materials**
 
 - [Slides](./APOC_ROAPA/)
-- See [Guillaume Dalle's website](https://github.com/gdalle/MPROCourses) for his teaching material
+- See [Guillaume Dalle's website](https://github.com/gdalle/MPROCourses) for his teaching materials
 
 ## Decomposition methods in mathematical programming
 
 **Teaching materials**
 
 - [Slides](./DECO/)
-- See [Guillaume Dalle's website](https://github.com/gdalle/MPROCourses) for his teaching material
+- See [Guillaume Dalle's website](https://github.com/gdalle/MPROCourses) for his teaching materials
