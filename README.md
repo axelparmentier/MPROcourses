@@ -6,7 +6,11 @@ Notes / slides for courses given at [Master Parisien de Recherche Opérationnell
 
 Course ID :
 
-- APOC at MPRO
-- ROAPA at 3A GI/IMI at ENPC
+- APOC (Apprentissage pour l'optimisation combinatoire) at MPRO
+- ROAPA (Recherche Opérationnelle et APpprentissage Automatique) in the 3A GI/IMI of ENPC
 
-[slides](./APOC_ROAPA/)
+[Slides](./APOC_ROAPA/)
+
+## Decomposition methods in mathematical programming
+
+[Slides](./DECO/)
